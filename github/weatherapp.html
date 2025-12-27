@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="home-screen">
+    <h1>Weather App</h1>
+    <button onclick="startApp()">Start</button>
+  </div>
+
+  <div id="weather-container" style="display: none;">
+    <div id="nav-dot" style="display: none;" onclick="toggleNav()">☰</div>
+    <div id="nav-menu">
+      <span onclick="setTab('today')">Today</span>
+      <span onclick="setTab('tomorrow')">Tomorrow</span>
+      <span onclick="setTab('weekly')">7-Day Forecast</span>
+    </div>
+    <h2>Weather App</h2>
+    <input type="text" id="city" placeholder="Enter city">
+    <button onclick="getweather()">Search</button>
+
+    <p id="date-display" style="display:none;"></p>
+    <img id="weather-icon" alt="Weather Icon">
+    <div id="temp-div"></div>
+    <div id="weather-info"></div>
+    <div id="hourly-forecast"></div>
+    <div id="weekly-forecast" style="display: none;"></div>
+
+    <div id="weather-details">
+      <div class="weather-detail">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/temperature.png" alt="Feels Like">
+        <p id="feels-like">--</p>
+      </div>
+      <div class="weather-detail">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/humidity.png" alt="Humidity">
+        <p id="humidity">--</p>
+      </div>
+      <div class="weather-detail">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/atmospheric-pressure.png" alt="Pressure">
+        <p id="pressure">--</p>
+      </div>
+      <div class="weather-detail">
+        <img id="desc-icon" src="" alt="Condition Icon" style="display: none;">
+        <p id="condition">--</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
