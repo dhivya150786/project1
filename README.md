@@ -1,4 +1,4 @@
-# project1
+## project1
 Weather App – Project Description
 	The Weather App is a web-based application developed using HTML, CSS, and JavaScript that allows users to check real-time weather information for any city. The app provides an interactive and user-friendly interface with a home screen that smoothly transitions to the main weather dashboard.
 	Users can search for a city and view current weather conditions, including temperature, weather description, feels-like temperature, humidity, and atmospheric pressure. The application also includes Today, Tomorrow, and 7-Day weather forecasts, making it easy for users to plan ahead.
